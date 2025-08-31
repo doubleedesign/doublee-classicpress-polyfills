@@ -1,0 +1,22 @@
+{
+	"name": "doubleedesign/doublee-classicpress-polyfills",
+	"version": "0.0.1",
+	"description": "Polyfills and workarounds for ClassicPress compatibility for selected third-party WordPress plugins.",
+	"type": "wordpress-plugin",
+	"authors": [
+		{
+			"name": "Leesa Ward",
+			"email": "leesa@doubleedesign.com.au"
+		}
+	],
+	"autoload": {
+		"psr-4": {
+			"Doubleedesign\\ClassicPress\\Polyfills\\": "src/"
+		}
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"require-dev": {
+		"laravel/pint": "^1.24"
+	}
+}
